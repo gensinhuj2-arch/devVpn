@@ -1,0 +1,54 @@
+{
+  "servers": [
+    {
+      "name": "Netherlands",
+      "code": "NL",
+      "flag": "🇳🇱",
+      "endpoint": "nl.your-server.com:51820",
+      "port": 51820,
+      "dns": "1.1.1.1, 1.0.0.1",
+      "allowed_ips": "0.0.0.0/0, ::/0",
+      "server_public_key": "Su0NpFGEkyQetuDVtC/pTefGZLLIeO3M652qUqPmu1E="
+    },
+    {
+      "name": "Israel",
+      "code": "IL",
+      "flag": "🇮🇱",
+      "endpoint": "il.your-server.com:51820",
+      "port": 51820,
+      "dns": "1.1.1.1, 1.0.0.1",
+      "allowed_ips": "0.0.0.0/0, ::/0",
+      "server_public_key": "1ya4ljPAOOMUdTeIkt33B5IUVGbpuXt9kDeMagPQuCw="
+    },
+    {
+      "name": "Germany",
+      "code": "DE",
+      "flag": "🇩🇪",
+      "endpoint": "de.your-server.com:51820",
+      "port": 51820,
+      "dns": "1.1.1.1, 1.0.0.1",
+      "allowed_ips": "0.0.0.0/0, ::/0",
+      "server_public_key": "jCvV9iFYEirpp2Qi7oXKxSyH0qvOUB6doKUTAVsGiU0="
+    },
+    {
+      "name": "Finland",
+      "code": "FI",
+      "flag": "🇫🇮",
+      "endpoint": "fi.your-server.com:51820",
+      "port": 51820,
+      "dns": "1.1.1.1, 1.0.0.1",
+      "allowed_ips": "0.0.0.0/0, ::/0",
+      "server_public_key": "LkmdYeX9syFUkH0UOmRRHPorb1jF75DZ4TsV1SrDR1A="
+    },
+    {
+      "name": "United States",
+      "code": "US",
+      "flag": "🇺🇸",
+      "endpoint": "us.your-server.com:51820",
+      "port": 51820,
+      "dns": "1.1.1.1, 1.0.0.1",
+      "allowed_ips": "0.0.0.0/0, ::/0",
+      "server_public_key": "tcFe5+XHoE1iG9H3um+0S5iSEtx83veSBjjhYYYEfgQ="
+    }
+  ]
+}
