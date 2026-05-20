@@ -1,0 +1,22 @@
+# Generated configs (contain private keys)
+configs/*.conf
+qrcodes/*.png
+server_deploy/*.conf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
